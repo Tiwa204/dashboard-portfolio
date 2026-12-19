@@ -1,0 +1,37 @@
+Marker,System,SystemSort,Unit,Low,High,Margin,LimitType
+ALT,Liver,1,U/L,7.0,56.0,4.9,Range
+AST,Liver,1,U/L,10.0,40.0,3.0,Range
+ALP,Liver,1,U/L,44.0,147.0,10.3,Range
+GGT,Liver,1,U/L,8.0,61.0,5.3,Range
+T. bilirubin,Liver,1,mg/dL,0.1,1.2,0.11,Range
+Albumin,Liver,1,g/dL,3.5,5.0,0.15,Range
+Creatinine,Kidney,2,mg/dL,0.7,1.3,0.06,Range
+BUN,Kidney,2,mg/dL,7.0,20.0,1.3,Range
+eGFR,Kidney,2,mL/min/1.73m2,90.0,,9.0,Lower limit
+Uric acid,Kidney,2,mg/dL,3.5,7.2,0.37,Range
+Urine ACR,Kidney,2,mg/g,,30.0,3.0,Upper limit
+Total chol.,Cardiovascular,3,mg/dL,,200.0,20.0,Upper limit
+LDL,Cardiovascular,3,mg/dL,,100.0,10.0,Upper limit
+HDL,Cardiovascular,3,mg/dL,40.0,,4.0,Lower limit
+Triglycerides,Cardiovascular,3,mg/dL,,150.0,15.0,Upper limit
+Systolic BP,Cardiovascular,3,mmHg,90.0,120.0,3.0,Range
+Diastolic BP,Cardiovascular,3,mmHg,60.0,80.0,2.0,Range
+Resting HR,Cardiovascular,3,bpm,60.0,100.0,4.0,Range
+Fasting glucose,Metabolic & Endocrine,4,mg/dL,70.0,99.0,2.9,Range
+HbA1c,Metabolic & Endocrine,4,%,4.0,5.6,0.16,Range
+TSH,Metabolic & Endocrine,4,mIU/L,0.4,4.0,0.36,Range
+Vitamin D,Metabolic & Endocrine,4,ng/mL,30.0,,3.0,Lower limit
+BMI,Metabolic & Endocrine,4,kg/m2,18.5,24.9,0.64,Range
+Hemoglobin,Blood,5,g/dL,12.0,17.5,0.55,Range
+Hematocrit,Blood,5,%,36.0,51.0,1.5,Range
+WBC,Blood,5,10^3/uL,4.0,11.0,0.7,Range
+Platelets,Blood,5,10^3/uL,150.0,400.0,25.0,Range
+Ferritin,Blood,5,ng/mL,20.0,300.0,28.0,Range
+Sodium,Electrolytes,6,mmol/L,135.0,145.0,1.0,Range
+Potassium,Electrolytes,6,mmol/L,3.5,5.1,0.16,Range
+Calcium,Electrolytes,6,mg/dL,8.6,10.3,0.17,Range
+Magnesium,Electrolytes,6,mg/dL,1.7,2.2,0.05,Range
+SpO2,Respiratory,7,%,95.0,100.0,0.5,Range
+Resp. rate,Respiratory,7,br/min,12.0,20.0,0.8,Range
+hs-CRP,Immune,8,mg/L,,3.0,0.3,Upper limit
+ESR,Immune,8,mm/hr,,20.0,2.0,Upper limit
